@@ -1,5 +1,7 @@
 # brain-hemorrhage-edema-competition —— 脑出血 / 水肿影像数据竞赛工作区
 
+[![访客统计](https://visitor-badge.laobi.icu/badge?page_id=daydream-wjh.brain-hemorrhage-edema-competition&left_text=Visitors&logo=github)](#访客统计)
+
 > 一个医学影像数据挖掘竞赛的原始工作目录：数据、两段探索性 notebook、两个 MATLAB 遗留文件。
 > **当前状态：数据已就位，建模尚未开始。** 本 README 按实际代码内容撰写，不含任何成绩宣称。
 
@@ -215,3 +217,14 @@ df = t1.merge(t2, on='key', suffixes=('', '_t2'))
 - [ ] 问题2：把随访记录整理成 (患者, 随访时刻, ED_volume) 的时序，拟合进展曲线并算全体/亚组残差。
 - [ ] 问题3：90 天 mRS 作为有序等级目标（`90天mRS` 在测试集为空，训练集 100 例可用）。
 - [ ] 补 `requirements.txt`、`.gitignore`，清理 `.idea/` 与 `.mat` 遗留文件。
+
+## 访客统计
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/visitor-stats/visitor-trend-dark.svg">
+  <img alt="访客趋势折线图：GitHub 官方流量统计的每日页面浏览量与独立访客数" src="docs/assets/visitor-stats/visitor-trend-light.svg" width="860">
+</picture>
+
+折线图数据来自 GitHub 官方 Traffic API：蓝线是每日页面浏览量（PV），橙线是每日独立访客数（UV，按日去重）。GitHub 只保留最近 14 天明细，[GitHub Actions 工作流](.github/workflows/visitor-stats.yml)每天把最新数据合并进[仓库内历史记录](docs/assets/visitor-stats/history.json)，再绘制成最近 30 天的趋势图（不足 30 天时展示已有全部天数）。
+
+顶部访客徽章由第三方按图片加载次数计数，与这里的 GitHub 官方流量口径不同，两者数值会有差异；徽章与图表都只与仓库页面有关。
